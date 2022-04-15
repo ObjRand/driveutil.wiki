@@ -1,3 +1,7 @@
 # GetDrivesLetterFromName (drive_name)
 
-Get a drives letter from the name. Args = [drive_name]
+Gets a drives letter from the name. Args = [drive_name]
+
+# SearchForDriveName (drive_name)
+
+Searches for a drive with the given name. Args = [drive_name]
