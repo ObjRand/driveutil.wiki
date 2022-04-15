@@ -10,7 +10,38 @@ Searches for a drive with the given name. Args = [drive_name]
 
 Get all drives used currently
 
-# GetDrivesSpace (drive_letter, space_number = 1, display_GB_MB_KB = True)
+# GetDrivesInfo (drive_letter, info_number = 1)
+
+
+You can access:
+
+
+   1 - Volume Name (EX: KINGSTON)
+
+
+   2 - Volume Serial Number (EX: 0x43097c6b)
+
+
+   3 - Max Component Length (EX: 255)
+
+
+   4 - File System Name (EX: FAT32)
+
+
+And more!
+    
+
+
+Test what you can get! (1 - 22 I think.) (EX: 5 - Is ReadWrite)
+    
+
+
+Command used: \"fsutil fsinfo volumeinfo\" (EX: fsutil fsinfo volumeinfo h:/)
+
+
+Args = [drive_letter, space_number = 1, display_GB_MB_KB = True]
+
+# GetDrivesSpace (drive_letter, info_number = 1)
 
 You can access:
 
